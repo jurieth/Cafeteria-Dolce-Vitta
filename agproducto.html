@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>AGREGAR PRODUCTO</title>
+    <link rel="stylesheet" href="APARIENCIA.CSS?v=1.0">
+</head>
+<body>
+    <header>
+        <h2>Agregar Productos</h2>
+    </header>
+    <form action="agregar_producto.php" method="post">
+        <div class="div1">
+
+            <label for="nombre">NOMBRE</label><br>
+            <input type="text" id="nombre" name="nombre" required><br><br>
+
+            <label for="descripcion">DESCRIPCIÓN</label><br>
+            <textarea id="descripcion" name="descripcion" required></textarea><br><br>
+
+            <label for="categoria">CATEGORÍA</label><br>
+            <input type="text" id="categoria" name="categoria" required><br><br>
+
+            <label for="unidad_medida">UNIDAD DE MEDIDA</label><br>
+            <select id="unidad_medida" name="unidad_medida" required>
+                <option value="libra">Libra</option>
+                <option value="kilo">Kilo</option>
+                <option value="litros">Litros</option>
+                <option value="metros">Metros</option>
+                <option value="caja">Caja</option>
+            </select><br><br>
+
+            <label for="cantidad_disponible">CANTIDAD DISPONIBLE</label><br>
+            <input type="number" id="cantidad_disponible" name="cantidad_disponible" required><br><br>
+
+            <label for="precio_compra">PRECIO DE COMPRA</label><br>
+            <input type="number" step="0.01" id="precio_compra" name="precio_compra" required><br><br>
+
+            <label for="precio_venta">PRECIO DE VENTA</label><br>
+            <input type="number" step="0.01" id="precio_venta" name="precio_venta" required><br><br>
+
+            <label for="fecha_ingreso">FECHA DE INGRESO</label><br>
+            <input type="date" id="fecha_ingreso" name="fecha_ingreso" required><br><br>
+
+            <label for="fecha_vencimiento">FECHA DE VENCIMIENTO</label><br>
+            <input type="date" id="fecha_vencimiento" name="fecha_vencimiento" required><br><br>
+
+            <button type="submit">Registrar</button><br><br>
+
+            <a href="producto.php"><button type="button">Regresar</button></a>
+        </div>
+    </form>
+</body>
+</html>

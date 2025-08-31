@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>MENU DE COMIDAS</title>
+  <link rel="stylesheet" href="ESTILO.CSS">
+</head>
+<body>
+  <h1>🍽️ MENU DE COMIDAS</h1>
+
+  <div class="menu-container">
+    <div class="item" data-nombre="HAMBURGUESA CON PAPAS" data-precio="90">
+      <h2>HAMBURGUESA CON PAPAS</h2>
+      <img src="HAMBURGUESA.jpeg" alt="HAMBURGUESA CON PAPAS" width="70" height="70">
+      <p>Jugosa carne de res, queso, lechuga y tomate en pan artesanal, servida con papas fritas.</p>
+      <span>L.90</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+    <div class="item" data-nombre="POLLO FRITO" data-precio="90">
+      <h2>POLLO FRITO</h2>
+      <img src="POLLO.jpeg" alt="POLLO FRITO" width="70" height="70">
+      <p>Crujientes piezas de pollo acompañadas de papas y aderezo especial.</p>
+      <span>L.90</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+    <div class="item" data-nombre="TACOS MEXICANOS" data-precio="70">
+      <h2>TACOS MEXICANOS</h2>
+      <img src="TACOS.jpeg" alt="TACOS MEXICANOS" width="70" height="70">
+      <p>3 tacos con carne asada, cebolla, cilantro y salsa picante.</p>
+      <span>L.70</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+    <div class="item" data-nombre="PASTA ALFREDO" data-precio="75">
+      <h2>PASTA ALFREDO</h2>
+      <img src="PASTAL.jpeg" alt="PASTA ALFREDO" width="70" height="70">
+      <p>Pasta cremosa con salsa Alfredo, pechuga de pollo y queso parmesano.</p>
+      <span>L.75</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+    <div class="item" data-nombre="BISTEC ENCEBOLLADO" data-precio="100">
+      <h2>BISTEC ENCEBOLLADO</h2>
+      <img src="ENSEBOLLADO.jpeg" alt="BISTEC ENCEBOLLADO" width="70" height="70">
+      <p>Filete de res con cebolla caramelizada, arroz y ensalada fresca.</p>
+      <span>L.100</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+    <div class="item" data-nombre="BALEADA" data-precio="25">
+      <h2>BALEADA</h2>
+      <img src="BALEADAS.jpeg" alt="BALEADA" width="70" height="70">
+      <p>Tortilla de harina con frijoles refritos, mantequilla y queso rallado. ¡Tradicional y deliciosa!</p>
+      <span>L.25</span>
+      <button class="btn-agregar">+</button>
+    </div>´
+
+     <div class="item" data-nombre="SANDWICH CLUB" data-precio="25">
+      <h2>SANDWICH CLUB</h2>
+      <img src="SANDWICH CLUB.jpg" alt="SANDWICH CLUB" width="70" height="70">
+      <p>TPan tostado con jamón, pollo, tocino, lechuga, tomate, queso y aderezo especial. Acompañado con papas.</p>
+      <span>L.85</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+     <div class="item" data-nombre="ENSALADA CESAR CON POLLO" data-precio="25">
+      <h2>ENSALADA CESAR CON POLLO</h2>
+      <img src="Ensalada César con Pollo.jpg" alt="ENSALADA CESAR CON POLLO" width="70" height="70">
+      <p>Lechuga fresca, pollo a la plancha, crutones, queso parmesano y aderezo César.</p>
+      <span>L.70</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+     <div class="item" data-nombre="PANINI JAMON Y QUESO" data-precio="25">
+      <h2>PANINI JAMON Y QUESO</h2>
+      <img src="PANINI JAMON Y QUESO.jpg" alt="PANINI JAMON Y QUESO" width="70" height="70">
+      <p>Pan prensado con jamón ahumado, queso suizo y mantequilla, servido caliente.</p>
+      <span>L.60</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+     <div class="item" data-nombre="DESAYUNO TIPICO" data-precio="25">
+      <h2>DESAYUNO TIPICO</h2>
+      <img src="DESAYUNO TIPICO.jpg" alt="DESAYUNO TIPICO" width="70" height="70">
+      <p>Huevos al gusto, frijoles refritos, plátano maduro, mantequilla y tortillas calientes.</p>
+      <span>L.55</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+     <div class="item" data-nombre="BURRITO" data-precio="25">
+      <h2>BURRITO</h2>
+      <img src="BURRITO.jpg" alt="BURRITO" width="70" height="70">
+      <p>Tortilla de harina rellena con huevos revueltos, frijoles, queso y tocino o jamón.</p>
+      <span>L.60</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+     <div class="item" data-nombre="NUGGETS DE POLLO" data-precio="25">
+      <h2>NUGGETS DE POLLO</h2>
+      <img src="NUGGETS DE POLLO.jpg" alt="NUGGETS DE POLLO" width="70" height="70">
+      <p>Porción de nuggets crujientes con papas fritas y aderezo.</p>
+      <span>L.60</span>
+      <button class="btn-agregar">+</button>
+    </div>
+  </div>
+
+  <div id="carrito">
+    <h2>
+      <img src="CARRITOCOM.jpeg" alt="Carrito" width="50" height="50" style="vertical-align: middle; margin-right: 8px;">
+    </h2>
+    <ul id="lista-carrito"></ul>
+    <p>Total: L.<span id="total">0</span></p>
+
+     <!-- Botón Finalizar Compra -->
+     <button onclick="window.location.href='personalizar.html'" style="padding: 10px 20px; font-size: 16px; cursor: pointer; background-color: #6d4c41; color: white; border: none; border-radius: 6px;">
+      MODIFICA TU PEDIDO
+    </button>
+    <br><br>
+    <button onclick="window.location.href='INGRESAR.HTML'" style="padding: 10px 20px; font-size: 16px; cursor: pointer; background-color: #6d4c41; color: white; border: none; border-radius: 6px;">
+      ⬅️ Regresar al Menú Principal
+    </button>
+  </div>
+
+  <script>
+    const botonesAgregar = document.querySelectorAll('.btn-agregar');
+    const listaCarrito = document.getElementById('lista-carrito');
+    const totalSpan = document.getElementById('total');
+    const btnFinalizar = document.getElementById('finalizar-compra');
+
+    // ✅ Recuperar carrito desde localStorage o empezar vacío
+    let carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+
+    actualizarCarrito(); // Mostrar productos al cargar
+
+    botonesAgregar.forEach(boton => {
+      boton.addEventListener('click', () => {
+        const itemDiv = boton.parentElement;
+        const nombre = itemDiv.dataset.nombre;
+        const precio = parseFloat(itemDiv.dataset.precio);
+
+        const productoExistente = carrito.find(p => p.nombre === nombre);
+
+        if (productoExistente) {
+          productoExistente.cantidad += 1;
+        } else {
+          carrito.push({ nombre, precio, cantidad: 1 });
+        }
+
+        actualizarCarrito();
+      });
+    });
+
+    function actualizarCarrito() {
+      listaCarrito.innerHTML = '';
+      let total = 0;
+
+      carrito.forEach((item, index) => {
+        const li = document.createElement('li');
+        li.textContent = `${item.nombre} x${item.cantidad} - L.${(item.precio * item.cantidad).toFixed(2)}`;
+
+        const btnEliminar = document.createElement('button');
+        btnEliminar.textContent = 'Eliminar';
+        btnEliminar.style.marginLeft = '10px';
+        btnEliminar.addEventListener('click', () => {
+          carrito.splice(index, 1);
+          actualizarCarrito();
+        });
+
+        li.appendChild(btnEliminar);
+        listaCarrito.appendChild(li);
+
+        total += item.precio * item.cantidad;
+      });
+
+      totalSpan.textContent = total.toFixed(2);
+      localStorage.setItem('carrito', JSON.stringify(carrito)); // ✅ Guardar carrito
+    }
+
+    btnFinalizar.addEventListener('click', () => {
+      if (carrito.length === 0) {
+        alert('El carrito está vacío.');
+        return;
+      }
+
+      localStorage.setItem('carrito', JSON.stringify(carrito)); // ✅ Guardar antes de ir a pago
+      window.location.href = 'pago.html';
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>MENU DE BEBIDAS FRIAS</title>
+  <link rel="stylesheet" href="ESTILO.CSS">
+</head>
+<body>
+  <h1>🥤 MENU DE BEBIDAS FRIAS</h1>
+
+  <div class="menu-container">
+  </div>
+  <div class="menu-container">
+    <div class="item" data-nombre="FRAPPE" data-precio="50">
+      <h2>FRAPPE</h2>
+      <img src="FRAPPE.jpeg" alt="FRAPPE" width="70" height="70">
+      <p>Bebida fría con base de chocolate, leche y hielo, coronado con crema batida.</p>
+      <span>L.50</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+    <div class="item" data-nombre="MOKA FRIO" data-precio="65">
+      <h2>MOKA FRIO</h2>
+      <img src="MOKAFRIO.jpeg" alt="MOKA FRIO" width="70" height="70">
+      <p>Café, leche, chocolate y hielo. Perfecto para los amantes del cacao.</p>
+      <span>L.65</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+    <div class="item" data-nombre="BATIDOS" data-precio="35">
+      <h2>BATIDOS</h2>
+      <img src="BATIDOS.jpeg" alt="BATIDOS" width="70" height="70">
+      <p>Deliciosos batidos naturales preparados al instante con frutas frescas, leche fría y hielo.</p>
+      <span>L.35</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+    <div class="item" data-nombre="ICE LATTE" data-precio="45">
+      <h2>ICE LATTE</h2>
+      <img src="ICELATTE.jpeg" alt="ICE LATTE" width="70" height="70">
+      <p>Una bebida suave, cremosa y refrescante, ideal para los amantes del café.</p>
+      <span>L.45</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+    <div class="item" data-nombre="ICE CAPPUCHINO" data-precio="50">
+      <h2>ICE CAPPUCHINO</h2>
+      <img src="ICECAPPUCHINO.jpeg" alt="ICE CAPPUCHINO" width="70" height="70">
+      <p>Bebida fría y cremosa hecha con café, leche y hielo, ideal para refrescarse.</p>
+      <span>L.50</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+    <div class="item" data-nombre="CAFE CON PIÑA Y COCO" data-precio="80">
+      <h2>CAFE CON PIÑA Y COCO</h2>
+      <img src="PIÑACOCO.jpeg" alt="CAFE CON PIÑA Y COCO" width="70" height="70">
+      <p>Una mezcla tropical y refrescante con un toque exótico.</p>
+      <span>L.80</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+    <div class="item" data-nombre="ICED VANILLA LATTE" data-precio="55">
+      <h2>ICED VANILLA LATTE</h2>
+      <img src="VANILLA.jpeg" alt="ICED VANILLA LATTE" width="70" height="70">
+      <p>Café espresso con leche fría, hielo y un toque de vainilla.</p>
+      <span>L.55</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+    <div class="item" data-nombre="FREDDO EXPRESSO" data-precio="95">
+      <h2>FREDDO EXPRESSO</h2>
+      <img src="FREDDO.jpeg" alt="FREDDO EXPRESSO" width="70" height="70">
+      <p>Café espresso batido con hielo, fuerte y refrescante.</p>
+      <span>L.95</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+     <div class="item" data-nombre="MATCHA LATTE FRIO" data-precio="95">
+      <h2>MATCHA LATTE FRIO</h2>
+      <img src="MATCHA LATTE FRIO.jpg" alt="MATCHA LATTE FRIO" width="70" height="70">
+      <p>Delicado té verde matcha mezclado con leche fría y endulzado ligeramente..</p>
+      <span>L.60</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+     <div class="item" data-nombre="MOCHA MENTA FRIO" data-precio="95">
+      <h2>MOCHA MENTA FRIO</h2>
+      <img src="MOCHA MENTA FRIO.jpg" alt="MOCHA MENTA FRIO" width="70" height="70">
+      <p>Chocolate, espresso y menta fresca con leche e hielo.</p>
+      <span>L.65</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+     <div class="item" data-nombre="TE CHAI FRIO" data-precio="95">
+      <h2>TE CHAI FRIO</h2>
+      <img src="TE CHAI FRIO.jpg" alt="TE CHAI FRIO" width="70" height="70">
+      <p>Té negro especiado con leche fría, hielo y un toque de canela.</p>
+      <span>L.65</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+     <div class="item" data-nombre="COLD BREW" data-precio="95">
+      <h2>COLD BREW</h2>
+      <img src="COLD BREW.jpg" alt="COLD BREW" width="70" height="70">
+      <p>Café infusionado en frío durante horas, suave y menos ácido. Refrescante y energizante.</p>
+      <span>L.70</span>
+      <button class="btn-agregar">+</button>
+    </div>
+  </div>
+  <div id="carrito">
+    <h2>
+      <img src="CARRITOCOM.jpeg" alt="Carrito" width="50" height="50" style="vertical-align: middle; margin-right: 8px;">
+    </h2>
+    <ul id="lista-carrito"></ul>
+    <p>Total: L.<span id="total">0</span></p>
+
+    <button onclick="window.location.href='personalizar.html'" style="padding: 10px 20px; font-size: 16px; cursor: pointer; background-color: #6d4c41; color: white; border: none; border-radius: 6px;">
+      MODIFICA TU PEDIDO
+    </button>
+    <br><br>
+    <button onclick="window.location.href='INGRESAR.HTML'" style="padding: 10px 20px; font-size: 16px; cursor: pointer; background-color: #6d4c41; color: white; border: none; border-radius: 6px;">
+      ⬅️ Regresar al Menú Principal
+    </button>
+  </div>
+
+  <script>
+    const botonesAgregar = document.querySelectorAll('.btn-agregar');
+    const listaCarrito = document.getElementById('lista-carrito');
+    const totalSpan = document.getElementById('total');
+    const btnFinalizar = document.getElementById('finalizar-compra');
+
+    // ✅ Recuperar el carrito desde localStorage
+    let carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+
+    actualizarCarrito(); // Mostrar productos si ya hay
+
+    botonesAgregar.forEach(boton => {
+      boton.addEventListener('click', () => {
+        const itemDiv = boton.parentElement;
+        const nombre = itemDiv.dataset.nombre;
+        const precio = parseFloat(itemDiv.dataset.precio);
+
+        const productoExistente = carrito.find(p => p.nombre === nombre);
+
+        if (productoExistente) {
+          productoExistente.cantidad += 1;
+        } else {
+          carrito.push({ nombre, precio, cantidad: 1 });
+        }
+
+        actualizarCarrito();
+      });
+    });
+
+    function actualizarCarrito() {
+      listaCarrito.innerHTML = '';
+      let total = 0;
+
+      carrito.forEach((item, index) => {
+        const li = document.createElement('li');
+        li.textContent = `${item.nombre} x${item.cantidad} - L.${(item.precio * item.cantidad).toFixed(2)} `;
+
+        const btnEliminar = document.createElement('button');
+        btnEliminar.textContent = 'Eliminar';
+        btnEliminar.style.marginLeft = '10px';
+        btnEliminar.addEventListener('click', () => {
+          carrito.splice(index, 1);
+          actualizarCarrito();
+        });
+
+        li.appendChild(btnEliminar);
+        listaCarrito.appendChild(li);
+
+        total += item.precio * item.cantidad;
+      });
+
+      totalSpan.textContent = total.toFixed(2);
+
+      // ✅ Guardar carrito actualizado en localStorage
+      localStorage.setItem('carrito', JSON.stringify(carrito));
+    }
+
+    btnFinalizar.addEventListener('click', () => {
+      if (carrito.length === 0) {
+        alert('El carrito está vacío.');
+        return;
+      }
+
+      // ✅ Guardar antes de redirigir
+      localStorage.setItem('carrito', JSON.stringify(carrito));
+      window.location.href = 'pago.html';
+    });
+  </script>
+</body>
+</html>

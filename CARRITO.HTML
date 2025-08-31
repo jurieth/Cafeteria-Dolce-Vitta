@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>CARRITO DE COMPRAS</title>
+</head>
+<body>
+
+  <!-- Producto -->
+  <div class="producto" data-id="1" data-nombre="Jugo Natural" data-precio="25">
+    <p>Jugo Natural - $25</p>
+    <button class="btn-agregar">+</button>
+  </div>
+
+  <div class="producto" data-id="2" data-nombre="Hamburguesa" data-precio="50">
+    <p>Hamburguesa - $50</p>
+    <button class="btn-agregar">+</button>
+  </div>
+
+  <!-- Carrito -->
+  <div id="carrito">
+    <ul id="lista-carrito"></ul>
+    <p>Total: $<span id="total">0</span></p>
+  </div>
+
+  <script>
+    const botonesAgregar = document.querySelectorAll('.btn-agregar');
+    const listaCarrito = document.getElementById('lista-carrito');
+    const totalSpan = document.getElementById('total');
+
+    // Recuperar carrito guardado
+    let carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+
+    // Mostrar carrito al cargar la página
+    actualizarCarrito();
+
+    botonesAgregar.forEach(boton => {
+      boton.addEventListener('click', () => {
+        const productoDiv = boton.parentElement;
+        const id = productoDiv.dataset.id;
+        const nombre = productoDiv.dataset.nombre;
+        const precio = parseFloat(productoDiv.dataset.precio);
+
+        const productoExistente = carrito.find(item => item.id === id);
+
+        if (productoExistente) {
+          productoExistente.cantidad += 1;
+        } else {
+          carrito.push({ id, nombre, precio, cantidad: 1 });
+        }
+
+        // Guardar carrito actualizado
+        localStorage.setItem('carrito', JSON.stringify(carrito));
+
+        actualizarCarrito();
+      });
+    });
+
+    function actualizarCarrito() {
+      listaCarrito.innerHTML = '';
+      let total = 0;
+
+      carrito.forEach(item => {
+        const li = document.createElement('li');
+        li.textContent = `${item.nombre} x${item.cantidad} - $${(item.precio * item.cantidad).toFixed(2)}`;
+        listaCarrito.appendChild(li);
+
+        total += item.precio * item.cantidad;
+      });
+
+      totalSpan.textContent = total.toFixed(2);
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acerca de - Dolce Vitta Coffe</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff8f0;
+      color: #4e342e;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    main {
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    h1 {
+      color: #6d4c41;
+      font-size: 30px;
+      margin-top: 40px;
+    }
+
+    p {
+      font-size: 17px;
+      line-height: 1.7;
+      margin-top: 20px;
+      margin-bottom: 40px;
+      text-align: justify;
+    }
+
+    .img-container {
+      margin: 30px auto;
+      text-align: center;
+    }
+
+    .img-container img {
+      width: 80%;
+      max-width: 400px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    button {
+      margin: 20px auto;
+      display: inline-block;
+      padding: 12px 24px;
+      font-size: 16px;
+      background-color: #6d4c41;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #5d4037;
+    }
+
+    .proveedor-grid {
+      display: none;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .proveedor-card {
+      background-color: #fbe9e7;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .proveedor-card:hover {
+      transform: scale(1.03);
+    }
+
+    .proveedor-icono {
+      font-size: 36px;
+      margin-bottom: 10px;
+      color: #6d4c41;
+    }
+
+    .proveedor-nombre {
+      font-weight: bold;
+      font-size: 18px;
+      color: #4e342e;
+    }
+
+    footer {
+      background-color: #d7ccc8;
+      padding: 20px;
+      color: #3e2723;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <!-- Menú de navegación opcional -->
+  </nav>
+
+  <main>
+
+    <h1>☕ El nacimiento de Dolce Vitta Coffee</h1>
+    <p>
+      Todo comenzó con un sueño, una conversación y una taza de café. En 2018, en una pequeña cocina iluminada por la luz de la tarde, dos amigos —Lucía y Mateo— se dieron cuenta de que su pasión por el café iba mucho más allá del sabor. Para ellos, el café era una experiencia: un puente entre culturas, un momento de pausa, un motivo para conectar.
+      <br><br>
+      Inspirados por los cafés tradicionales europeos y por la calidez del estilo de vida latinoamericano, decidieron crear un espacio donde la calidad, la historia y la hospitalidad se encontraran. Así nació Dolce Vitta Coffee, un rincón pensado para disfrutar de la vida a sorbos.
+      <br><br>
+      Desde el primer día, su misión ha sido clara: ofrecer un café excepcional, preparado con respeto por cada etapa del proceso, desde el grano hasta la taza. Cada detalle del local, desde su ambiente acogedor hasta la música que suena de fondo, está diseñado para invitar a quedarse, conversar, leer o simplemente disfrutar el momento.
+    </p>
+
+    <div class="img-container">
+      <img src="afuera.jpeg" alt="Interior de la cafetería" width="1500" height="400">
+    </div>
+
+    <h1>🌱 De la Tierra a tu Taza</h1>
+    <p>
+      Creemos que un gran café empieza mucho antes de ser servido. Por eso, nuestros granos provienen de una plantación familiar ubicada en las montañas de Antioquia, Colombia, a más de 1.800 metros sobre el nivel del mar. Este lugar, bañado por nieblas suaves y suelos volcánicos ricos, es ideal para cultivar granos de alta calidad.
+      <br><br>
+      Allí, don Ernesto y su familia —productores por generaciones— cultivan los granos 100% arábica de manera sostenible, respetando tanto la tierra como el trabajo humano. Cada grano es cosechado a mano en su punto óptimo de madurez, secado al sol y seleccionado cuidadosamente antes de emprender su viaje hacia nuestra barra.
+      <br><br>
+      Esta relación directa con los caficultores no solo nos asegura un café fresco y ético, sino que también nos permite apoyar prácticas responsables que conservan la biodiversidad y fortalecen las economías locales.
+    </p>
+
+    <div class="img-container">
+      <img src="cultivo.jpeg" alt="Cultivo de café">
+    </div>
+
+    <h1>☕ ¿Qué significa “Dolce Vitta”?</h1>
+    <p>
+      “Dolce Vitta” es nuestra forma de homenajear a “La Dolce Vita”, esa idea de disfrutar la vida con calma, sabor y belleza. Para nosotros, cada taza es una invitación a vivir con intención, a saborear los pequeños momentos y a reconectar con lo esencial.
+    </p>
+
+    <div class="img-container">
+      <img src="Tasa.jpeg" alt="Taza de café" width="1500" height="400">
+    </div>
+
+    <!-- 🔽 SECCIÓN DE PROVEEDORES -->
+    <h1>🤝 Nuestros Proveedores</h1>
+    <p>
+      En Dolce Vitta Coffee valoramos profundamente el trabajo de quienes hacen posible que llevemos a tu mesa productos de calidad.
+    </p>
+
+    <!-- BOTÓN SIEMPRE VISIBLE -->
+    <button onclick="mostrarProveedores()">📋 Ver Proveedores</button>
+
+    <!-- LISTA DE PROVEEDORES BONITA -->
+    <div id="proveedores" class="proveedor-grid">
+      <div class="proveedor-card">
+        <img src="lacteos.jpeg" width="50" height="50">
+        <div class="proveedor-nombre">Lindsay Acosta</div>
+      </div>
+      <div class="proveedor-card">
+        <img src="azucar.jpeg" width="50" height="50">
+        <div class="proveedor-nombre">Jacksary López</div>
+      </div>
+      <div class="proveedor-card">
+         <img src="chocolate.jpeg" width="50" height="50">
+        <div class="proveedor-nombre">Fernando Alvarado</div>
+      </div>
+      <div class="proveedor-card">
+      <img src="Pan.jpeg" width="50" height="50">
+        <div class="proveedor-nombre">Dayana Doblado</div>
+      </div>
+      <div class="proveedor-card">
+         <img src="carne.jpeg" width="50" height="50">
+        <div class="proveedor-nombre">Angélica Vásquez</div>
+      </div>
+      <div class="proveedor-card">
+         <img src="verdurasyfrutas.jpeg" width="50" height="50">
+        <div class="proveedor-nombre">Cristhy Padilla</div>
+      </div>
+      <div class="proveedor-card">
+         <img src="cafe.jpeg" width="50" height="50">
+        <div class="proveedor-nombre">Delia Rodriguez</div>
+      </div>
+    </div>
+
+    <!-- BOTÓN DE REGRESO (ABAJO DEL TODO) -->
+  <button onclick="window.location.href='sobrenosotros.HTML'">
+      ⬅️ Regresar al SOBRE NOSOTROS
+    </button>
+
+  </main>
+
+  <footer>
+    &copy; 2025 Dolce Vitta Coffe. Tradición desde 1963.
+  </footer>
+
+  <script>
+    function mostrarProveedores() {
+      const lista = document.getElementById("proveedores");
+      lista.style.display = (lista.style.display === "grid") ? "none" : "grid";
+    }
+  </script>
+
+</body>
+</html>

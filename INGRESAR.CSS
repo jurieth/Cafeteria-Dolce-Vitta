@@ -1,0 +1,271 @@
+/* ====== ESTILOS GENERALES ====== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Georgia', serif;
+  background-color: #f9f6f1;
+  color: #3b2f28;
+  background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+}
+
+h2 {
+  font-size: 2.5em;
+  margin-bottom: 30px;
+}
+
+/* ====== MENÚ DE NAVEGACIÓN ====== */
+nav {
+  background-color: #4e3b2c;
+  padding: 15px 0;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  font-size: 1.1em;
+  transition: color 0.3s ease;
+}
+
+.menu li a:hover {
+  color: #d1b48c;
+}
+
+/* ====== VIDEO ====== */
+.fullscreen-video {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ====== SECCIÓN: CAFÉ ====== */
+.cafee {
+  background-color: #f3e6d8;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contenedor-cafee {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* ====== SECCIÓN: CHOCOLATES ====== */
+.chocolates {
+  background-color: #e6d6c2;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contenedor-chocolates {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* ====== SECCIÓN: TOPPINGS ====== */
+.toppings {
+  background-color: #f9f5ed;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contenedor-toppings {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* ====== TARJETAS DE PRODUCTO ====== */
+.producto {
+  background-color: #fffdf9;
+  border: 1px solid #d8c3a5;
+  border-radius: 12px;
+  padding: 20px;
+  width: 220px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s;
+}
+
+.producto:hover {
+  transform: scale(1.03);
+}
+
+.producto img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.producto h3 {
+  margin-top: 15px;
+  color: #3b2f28;
+  font-size: 1.2em;
+}
+
+.producto p {
+  font-size: 0.95em;
+  color: #6e5c4a;
+}
+
+.producto span {
+  font-weight: bold;
+  display: block;
+  margin: 10px 0;
+  color: #8b5e3c;
+}
+
+.producto button {
+  background-color: #a67c52;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.producto button:hover {
+  background-color: #8b6b45;
+}
+
+/* ====== SECCIÓN DE COMENTARIOS ====== */
+.comentarios {
+  background-color: #f0e8dc;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.formulario-comentario {
+  max-width: 500px;
+  margin: 0 auto;
+  background-color: #fffaf4;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border: 1px solid #d8c3a5;
+  text-align: left;
+}
+
+.formulario-comentario label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #4e3b2c;
+}
+
+.formulario-comentario input[type="text"],
+.formulario-comentario textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #cbb8a0;
+  border-radius: 6px;
+  background-color: #fdf9f4;
+  font-family: 'Georgia', serif;
+}
+
+.formulario-comentario textarea {
+  resize: vertical;
+}
+
+.estrellas {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-start;
+  gap: 5px;
+}
+
+.estrellas input {
+  display: none;
+}
+
+.estrellas label {
+  font-size: 1.5em;
+  color: #c4b097;
+  cursor: pointer;
+}
+
+.estrellas input:checked ~ label,
+.estrellas input:checked + label,
+.estrellas label:hover,
+.estrellas label:hover ~ label {
+  color: gold;
+}
+
+.formulario-comentario button {
+  background-color: #5e432b;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  margin-top: 20px;
+  border-radius: 6px;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+.formulario-comentario button:hover {
+  background-color: #3d2a1d;
+}
+/* Estilo base del menú */
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  position: relative;
+}
+
+.menu > li {
+  position: relative;
+  display: inline-block;
+}
+
+.menu a {
+  text-decoration: none;
+  padding: 10px 15px;
+  display: block;
+  background:  #cbb8;
+  color: white;
+}
+
+/* Submenú oculto */
+.submenu {
+  display: none;
+  position: absolute;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background: #733f30;
+  top: 100%;
+  left: 0;
+}
+
+/* Mostrar submenú al pasar el mouse */
+.menu li:hover .submenu {
+  display: block;
+}
+
+.submenu li a {
+  padding: 10px 15px;
+  color: white;
+  background: #733f30;
+}
+
+.submenu li a:hover {
+  background:  #ae8e85;
+}

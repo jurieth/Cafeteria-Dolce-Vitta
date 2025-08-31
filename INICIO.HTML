@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <style>
+  
+
+.cuadro {
+  position: relative;
+  width: 50%;
+  margin: 50px auto;
+  padding: 20px;
+  border: 2px solid #6f3e37;
+  border-radius: 20px;
+  background-color: #ffffff;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  height: auto;
+}
+
+.cuadro img.fondo {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.redes-sociales {
+  position: absolute;
+  top: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 15px;
+  z-index: 2;
+}
+
+.redes-sociales a img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+body {
+  margin: 0;
+  font-family:'Times New Roman', Times, serif;
+  background-color: #5c472e;
+  color: #151313;
+}
+
+header {
+  background-color: #6f4e37;
+  color: rgb(52, 50, 50);
+  padding: 2px;
+  text-align: center;
+}
+
+.boton-ingresar {
+  background-color: #885526;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 30px;
+  font-family: 'Times New Roman', Times, serif;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.boton-ingresar:hover {
+  background-color: #a65d2d;
+}
+
+footer {
+  background-color: #885526;
+  text-align: center;
+  padding: 1px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+</style>
+</head>
+<body>
+
+<!-- Cuadro con imagen y redes sociales -->
+<div class="cuadro">
+<div class="redes-sociales">
+  <a href="https://www.facebook.com/tu_usuario" target="_blank">
+    <img src="FACEBOOK.jpg" alt="Facebook">
+  </a>
+  <a href="https://www.instagram.com/tu_usuario" target="_blank">
+    <img src="INSTAGRAM.jpg" alt="Instagram">
+  </a>
+  <a href="https://www.tiktok.com/@tu_usuario" target="_blank">
+    <img src="TIKTOK.jpg" alt="TikTok">
+  </a>
+</div>
+
+<img src="fondo.jpg" alt="Imagen de café" class="fondo" />
+
+<a href="INGRESAR.HTML">
+  <button class="boton-ingresar" type="button">INGRESAR</button>
+</a>
+</div>
+
+</body>
+</html>
+

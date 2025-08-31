@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>MENU DE BEBIDAS CALIENTES</title>
+  <link rel="stylesheet" href="ESTILO.CSS">
+</head>
+<body>
+  <h1>☕ MENU DE BEBIDAS CALIENTES</h1>
+  <div class="menu-container">
+    <div class="item" data-nombre="CAPUCHINO" data-precio="60">
+      <h2>CAPUCHINO</h2>
+      <img src="capuchino.jpg" alt="CAPUCHINO"  width="70" height="70">
+      <p>Espuma cremosa con café espresso y leche al vapor.</p>
+      <span>L.60</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+    <div class="item" data-nombre="LATTE" data-precio="65">
+      <h2>LATTE</h2>
+      <img src="LATTE.jpg" alt="LATTE" width="70" height="70">
+      <p>Café suave con gran cantidad de leche vaporizada.</p>
+      <span>L.65</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+    <div class="item" data-nombre="CHOCOLATE CALIENTE" data-precio="55">
+      <h2>CHOCOLATE CALIENTE</h2>
+      <img src="CHOCOLATE.jpg" alt="CHOCOLATE CALIENTE"  width="70" height="70">
+      <p>Hecho con cacao puro y leche caliente, dulce y reconfortante.</p>
+      <span>L.55</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+    <div class="item" data-nombre="AMERICANO" data-precio="45">
+      <h2>AMERICANO</h2>
+      <img src="AMERICANO.jpeg" alt="AMERICANO"  width="70" height="70">
+      <p>Es una bebida suave y ligera hecha al agregar agua caliente al espresso.</p>
+      <span>L.45</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+    <div class="item" data-nombre="MOCACCINO" data-precio="60">
+      <h2>MOCACCINO</h2>
+      <img src="MOCA.jpeg" alt="MOCACCINO"  width="70" height="70">
+      <p>Es una bebida suave y ligera hecha al agregar agua caliente al espresso.</p>
+      <span>L.60</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+    <div class="item" data-nombre="CAFE CON LECHE" data-precio="50">
+      <h2>CAFE CON LECHE</h2>
+      <img src="CAFELECHE.jpeg" alt="CAFE CON LECHE"  width="70" height="70">
+      <p>Es una bebida suave y ligera hecha al agregar agua caliente al espresso.</p>
+      <span>L.50</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+     <div class="item" data-nombre="CAFE BOMBOM" data-precio="50">
+      <h2>CAFE BOMBOM</h2>
+      <img src="CAFE BOMBOM.jpg" alt="CAFE BOMBOM"  width="70" height="70">
+      <p>Café espresso servido sobre una capa de leche condensada, dulce, cremoso y fuerte al mismo tiempo.</p>
+      <span>L.55</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+     <div class="item" data-nombre="LATTE TEA DE CANELA" data-precio="50">
+      <h2>LATTE TEA DE CANELA</h2>
+      <img src="LATTE TEA DE CANELA.jpg" alt="LATTE TEA DE CANELA"  width="70" height="70">
+      <p>Leche caliente infusionada con té suave y canela natural, creando una bebida especiada y delicada.</p>
+      <span>L.60</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+     <div class="item" data-nombre="LATTE DE COCO" data-precio="50">
+      <h2>LATTE DE COCO</h2>
+      <img src="LATTE DE COCO.jpg" alt="LATTE DE COCO"  width="70" height="70">
+      <p>Café espresso mezclado con leche vaporizada y un toque suave de coco, dulce y tropical.</p>
+      <span>L.70</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+     <div class="item" data-nombre="LATTE MIEL" data-precio="50">
+      <h2>LATTE MIEL</h2>
+      <img src="LATTE MIEL.jpg" alt="LATTE MIEL"  width="70" height="70">
+      <p>Café suave con leche vaporizada endulzado naturalmente con miel pura, reconfortante y aromático.</p>
+      <span>L.65</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+     <div class="item" data-nombre="LATTE DE GALLETA" data-precio="50">
+      <h2>LATTE DE GALLETA</h2>
+      <img src="LATTE DE GALLETA.jpg" alt="LATTE DE GALLETA"  width="70" height="70">
+      <p>Delicioso café espresso con leche vaporizada y jarabe de galleta, coronado con crema batida y trozos de galleta.</p>
+      <span>L.70</span>
+      <button class="btn-agregar">+</button>
+    </div>
+
+     <div class="item" data-nombre="TE CHAI CON ESPECIAS" data-precio="50">
+      <h2>TE CHAI CON ESPECIAS</h2>
+      <img src="TE CHAI CON ESPECIAS.jpg" alt="TE CHAI CON ESPECIAS"  width="70" height="70">
+      <p>Infusión caliente de té negro con especias como canela, jengibre, clavo y cardamomo, combinada con leche cremosa.</p>
+      <span>L.65</span>
+      <button class="btn-agregar">+</button>
+    </div>
+  </div>
+
+  <!-- Carrito único con imagen de carrito en el título -->
+  <div id="carrito">
+    <h2>
+      <img src="CARRITOCOM.jpeg" alt="Carrito" width="50" height="50" style="vertical-align: middle; margin-right: 8px;">
+    </h2>
+    <ul id="lista-carrito"></ul>
+    <p>Total: L.<span id="total">0</span></p>
+
+    <!-- Botón Finalizar Compra -->
+    <button onclick="window.location.href='personalizar.HTML'" style="padding: 10px 20px; font-size: 16px; cursor: pointer; background-color: #6d4c41; color: white; border: none; border-radius: 6px;">
+      MODIFICA TU PEDIDO
+    </button><br>
+    <br><br>
+    <button onclick="window.location.href='INGRESAR.HTML'" style="padding: 10px 20px; font-size: 16px; cursor: pointer; background-color: #6d4c41; color: white; border: none; border-radius: 6px;">
+      ⬅️ Regresar al Menú Principal
+    </button>
+  </div>
+
+  <script>
+    const botonesAgregar = document.querySelectorAll('.btn-agregar');
+    const listaCarrito = document.getElementById('lista-carrito');
+    const totalSpan = document.getElementById('total');
+    const btnFinalizar = document.getElementById('finalizar-compra');
+
+    // ✅ RECUPERAR carrito de localStorage o empezar vacío
+    let carrito = JSON.parse(localStorage.getItem('carrito')) || [];
+
+    // Mostrar lo que ya hay en carrito
+    actualizarCarrito();
+
+    botonesAgregar.forEach(boton => {
+      boton.addEventListener('click', () => {
+        const itemDiv = boton.parentElement;
+        const nombre = itemDiv.dataset.nombre;
+        const precio = parseFloat(itemDiv.dataset.precio);
+
+        const productoExistente = carrito.find(p => p.nombre === nombre);
+
+        if (productoExistente) {
+          productoExistente.cantidad += 1;
+        } else {
+          carrito.push({ nombre, precio, cantidad: 1 });
+        }
+
+        actualizarCarrito();
+      });
+    });
+
+    function actualizarCarrito() {
+      listaCarrito.innerHTML = '';
+      let total = 0;
+
+      carrito.forEach((item, index) => {
+        const li = document.createElement('li');
+        li.textContent = `${item.nombre} x${item.cantidad} - L.${(item.precio * item.cantidad).toFixed(2)} `;
+
+        // Botón para eliminar producto
+        const btnEliminar = document.createElement('button');
+        btnEliminar.textContent = 'Eliminar';
+        btnEliminar.style.marginLeft = '10px';
+        btnEliminar.addEventListener('click', () => {
+          carrito.splice(index, 1);
+          actualizarCarrito();
+        });
+
+        li.appendChild(btnEliminar);
+        listaCarrito.appendChild(li);
+
+        total += item.precio * item.cantidad;
+      });
+
+      totalSpan.textContent = total.toFixed(2);
+
+      // ✅ GUARDAR carrito actualizado
+      localStorage.setItem('carrito', JSON.stringify(carrito));
+    }
+
+    // ✅ Finalizar compra guarda carrito y redirige a personalizar
+    btnFinalizar.addEventListener('click', () => {
+      if (carrito.length === 0) {
+        alert('El carrito está vacío.');
+        return;
+      }
+
+      localStorage.setItem('carrito', JSON.stringify(carrito));
+      window.location.href = 'personalizar.html';
+    });
+  </script>
+</body>
+</html>
